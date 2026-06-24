@@ -1,0 +1,37 @@
+{
+  "testLineLength": 10,
+  "users": [
+    {
+      "firstName": "Misha",
+      "lastName": "Udalov",
+      "age": 21,
+      "email": "mikeoudnet@yandex.ru",
+      "salary": 999999,
+      "department": "Auto"
+    },
+    {
+      "firstName": "Grisha",
+      "lastName": "Sirotkin",
+      "age": 27,
+      "email": "grrrrisha@mail.ru",
+      "salary": 1,
+      "department": "Street"
+    },
+    {
+      "firstName": "Artemiy",
+      "lastName": "Lebedev",
+      "age": 51,
+      "email": "really-cool@email.com",
+      "salary": 10000000,
+      "department": "VKontakte"
+    },
+    {
+      "firstName": "Elon",
+      "lastName": "Musk",
+      "age": 54,
+      "email": "memniy_cheliks@gmail.com",
+      "salary": 99999999,
+      "department": "Rastaman"
+    }
+  ]
+}

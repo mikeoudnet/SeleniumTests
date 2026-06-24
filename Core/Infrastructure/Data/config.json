@@ -1,0 +1,18 @@
+{
+  "browser": "chrome",
+  "settings": {
+    "arguments": [
+      "--incognito",
+      "--lang=en-US",
+      "--no-sandbox"
+    ],
+    "maximize": true
+  },
+  "timeouts": {
+    "explicit": 10,
+    "pageLoad": 30
+  },
+  "urls": {
+    "home": "https://demoqa.com/"
+  }
+}
